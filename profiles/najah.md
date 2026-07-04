@@ -6,3 +6,4 @@
 - **GitHub:** [@example](https://github.com/example)
 - **Fun fact:** I just made my first GitHub commit today 🎉
 - **Currently learning:** Git & GitHub 🚀
+- **Location:** 1-02-09
